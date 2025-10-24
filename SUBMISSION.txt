@@ -1,0 +1,6 @@
+
+Name: Prem Kansagra
+Email: premk22@iitk.ac.in
+OS/CPU/RAM: any modern laptop
+Language: Python 3.11
+Notes: Deterministic two‑phase simplex (no third‑party deps). Edmonds–Karp for flows.
